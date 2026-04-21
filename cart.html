@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>store cart</title>
+  <link rel="icon" href="images/عشوائي/icon - logo.webp">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+
+</head>
+
+
+
+<body>
+
+  <!-- start header  -->
+
+  <header>
+    <div class="top-header">
+      <div class="container">
+      <div class="row  d-flix align-items-center py-2">
+        <div class="col-6 col-md-4">
+          <a href="">
+             <img width="15%" src="images/iconn.png" alt="logo">
+          </a>
+        </div>
+
+    <div class="col-6 col-md-4">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+              
+            </div>
+           </div>
+
+
+        <div class="col-md-4 left-header d-none d-md-flex justify-content-end">
+          <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+            <span class="text-white">السلة</span>
+            <i class="fa-solid fa-cart-shopping text-white"></i>
+          </a>
+
+          <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+            <span class="text-white">الدخول</span>
+            <i class="fa-solid fa-user text-white"></i>
+          </a>
+
+          <a href="">
+            <span class="text-white">المفضلة</span>
+            <i class="fa-solid fa-heart text-white"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+</div>
+
+    <div class="button-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+
+          <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div>
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+            <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+              <i class="fa-solid fa-user"></i>
+            </button>
+          </div>
+
+
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">جواكيت</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="product2.html">جينزات</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="product3.html">احذية</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="product2.html">قمصان</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">ستر</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="product.html">كنزات</a>
+              </li>
+
+            </ul>
+
+          </div>
+        </div>
+      </nav>
+    </div>
+
+  </header>
+
+  <!-- end header  -->
+
+
+
+  <!-- START BUNNER  -->
+  <section class="bunner">
+    <h1 class="category-title">سلة المشتريات</h1>
+  </section>
+
+  <!-- END BUNNER  -->
+
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-8">
+        <div class="row row-cols-1 row-mini-card m-1">
+
+
+          <div class="col-12 mini-card d-flex justify-content-between align-items-center px-3">
+            <p class="cart-product-title">المنتج</p>
+<hr>
+            <p class="cart-product-title">السعر</p>
+<hr>
+            <p class="cart-product-title">الكمية</p>
+<hr>
+            <p class="cart-product-title">الاجمالي</p>
+
+          </div>
+
+
+          <div class="col-12 mini-card d-flex justify-content-between align-items-center px-3">
+            <div class="d-flex flex-column gap-2">
+              <img class="img-fluid" width="70px" src="images/products/product 2.webp" alt="">
+              <p>بنطال جينز</p>
+            </div>
+           <p class="reko">50$</p>
+            <div class="btn-group btns-quantity-mini feras">
+              <button type="button" class="btn">+</button>
+              <button type="button" class="btn">1</button>
+              <button type="button" class="btn">-</button>
+            </div>
+            <p class="btn btn-danger">100$</p>
+          </div>
+
+          
+          <div class="col-12 mini-card d-flex justify-content-between align-items-center px-3">
+            <div class="d-flex flex-column gap-2">
+              <img class="img-fluid" width="70px" src="images/products/product 5.webp" alt="">
+              <p>سترة شتوية</p>
+            </div>
+            <p class="reko">70$</p>
+            <div class="btn-group btns-quantity-mini feras">
+              <button type="button" class="btn">+</button>
+              <button type="button" class="btn">1</button>
+              <button type="button" class="btn">-</button>
+            </div>
+            <p class="btn btn-danger">140$</p>
+          </div>
+          <div class="col-12 mini-card d-flex justify-content-between align-items-center px-3">
+            <div class="d-flex flex-column gap-2">
+              <img class="img-fluid" width="70px" src="images/products/product 4.webp" alt="">
+              <p>قميص صيفي</p>
+            </div>
+            <p class="reko">45$</p>
+            <div class="btn-group btns-quantity-mini feras">
+              <button type="button" class="btn">+</button>
+              <button type="button" class="btn">1</button>
+              <button type="button" class="btn">-</button>
+            </div>
+            <p class="btn btn-danger">90$</p>
+          </div>
+          <div class="col-12 mini-card d-flex justify-content-between align-items-center px-3">
+            <div class="d-flex flex-column gap-2">
+              <img class="img-fluid" width="70px" src="images/products/product 1.webp" alt="">
+              <p>جاكيت البيسبول</p>
+            </div>
+            <p class="reko">25$</p>
+            <div class="btn-group btns-quantity-mini feras">
+              <button type="button" class="btn">+</button>
+              <button type="button" class="btn">1</button>
+              <button type="button" class="btn">-</button>
+            </div>
+            <p class="btn btn-danger">50$</p>
+          </div>
+
+
+
+        </div>
+       <div class="code d-flex mt-3 gap-2">
+        <input type="text" class="form-control w-25">
+        <button class="btn btn-primary">تطبيق كود الخصم</button>
+      </div>
+   </div>
+
+    <div class="col-md-4 ">
+      <div class="summery mt-5">
+        <h4 class="cart-product-title mt-3">ملخص سلة المشتريات</h4>
+        <div class="d-flex justify-content-between cart-item">
+          <p>المجموع :</p>
+          <p>200$</p>
+        </div>
+        <hr>
+
+         <div class="d-flex justify-content-between cart-item">
+          <p>المجموع :</p>
+          <p>500$</p>
+        </div>
+        <hr>
+
+        <div class="d-flex justify-content-between cart-item">
+          <p>قيمة الخصم  :</p>
+          <p>50$</p>
+        </div>
+        <hr>
+
+        <div class="d-flex justify-content-between cart-item">
+          <p>الاجمالي :</p>
+          <p>450$</p>
+        </div>
+        <hr>
+          <div class="d-flex justify-content-between">
+           <a href="index.html" class="btn btn-primary">العودة الى الممتجر </a>
+            <a href="checkout.html" class="btn btn-danger">الانتقال للدفع </a>
+          </div> 
+
+ 
+      </div>
+    </div>
+  </div>
+ </div>
+
+
+
+
+
+  <!-- start footer  -->
+
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 mt-3">
+        <div class="col f1 mb-3">
+          <img width="60%" class="p-10" src="images/footerr.png" alt="">
+          <hr class="text-white">
+          <p class="text-white">
+            متجر يهتم بالجودة و الكواليتي العالية و اسعارنا منافسة و لدينا دائما خصومات اسلوعية
+          </p>
+           <hr class="text-white">
+          <ul class="navbar-nav text-white">
+            <li><i class="fa-solid fa-location-dot"></i>حمص - الدبلان</li>
+            <li><i class="fa-solid fa-phone"></i>0937563436</li>
+            <li><i class="fa-solid fa-envelope"></i>info@magilla.com</li>
+          </ul>
+        </div>
+
+        <div class="col f2 mb-3">
+          <h3 class="text-white">اهم الروابط</h3>
+           <hr class="text-white w-75">
+          <ul class="navbar-nav">
+               <li><a href="index.html">الرئيسية </a></li>
+              <li><a href="category.html">قسم الستر و الجواكيت </a></li>
+              <li><a href="product.html">قسم الهوديز و داخله معلومات عن الشحن </a></li>
+              <li><a href="cart.html">سلة المشتريات </a></li>
+              <li><a href="checkout.html">اتمام الطلب </a></li>
+              <li><a href="product2.html">قسم القمسان و الجنزات </a></li>
+              <li><a href="product3.html">قسم الاحذية </a></li>
+
+          </ul>
+        </div>
+
+        <div class="col f3 mb-3">
+          <h3 class="text-white"> فروعنا </h3>
+           <hr class="text-white w-75">
+          <ul class="navbar-nav">
+            <li><a href="">حمص  /الدبلان </a></li>
+            <li><a href="">حمص /الحمرا </a></li>
+            <li><a href="">دمشق / قاسيون مول </a></li>
+            <li><a href="">دمشق / الصالحية </a></li>
+            <li><a href="">حلب / الموكامبو </a></li>
+          </ul>
+        </div>
+
+        <div class="col f4 mb-3">
+          <h3 class="text-white">النشرة البريدية</h3>
+           <hr class="text-white w-100">
+          <p>
+            نسعى الى توفير كل ماهو جديد و كل ما يرضي زبائننا
+          </p>
+          <form action="">
+            <input type="text" placeholder="الرجاء ادخال البريد" class="form-control mb-3">
+            <button class="btm w-100">اشتراك</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2">
+        <div class="col ">
+          <img class="w-15 justify-content-start p-3" src="images/عشوائي/payments.png" alt="">
+        </div>
+
+        <div class="col d-flex justify-content-end ">
+          <p class="text-white text-center p-3 ">magilla fashion new collection italian fire</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- end footer  -->
+
+
+
+
+  <!-- products  -->
+  <!-- start quick view products  -->
+  <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel">jackets</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+
+
+          <div class="row row-cols-1 row-cols-md-2">
+            <div class="col">
+              <img class="img-fluid" src="images/new products/new products 2.webp" alt="هوديز ">
+              <button class="btn btn-primary w-100">كافة التفاصيل </button>
+            </div>
+            <div class="col">
+              <img class="mt-3" width="30%" src="images/logo white.png" alt="">
+              <h1 class="modal-title fs-5 my-3"> هوديز شتوي</h1>
+              <p class="product-description">
+                color : gray ,made in: syria , high quality .
+              </p>
+              <div class="quick-reviews mb-2">
+                <span>تقييم الزبائن</span>
+
+                <div class="stars mb-2 d-inline-flex">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+
+              <div class="price mb-3">
+                <span> السعر : 33$</span>
+                <span> السعر : 43$</span>
+              </div>
+
+              <div class="btns d-flex gap-1 add-btn">
+                <div class="btn-group btns-quantity">
+                  <button type="button" class="btn">+</button>
+                  <button type="button" class="btn">1</button>
+                  <button type="button" class="btn">-</button>
+                </div>
+
+                <div class="d-flex gap-1">
+                  <button class="btn btn-danger">اضافة الى السلة</button>
+                  <button class="btn btn-success">شراء الان</button>
+                </div>
+              </div>
+
+              <hr>
+
+              <div class="gategory mb-2">
+                <span> التصنيفات </span>
+                <a href=""> البسة ماجيلا</a>
+              </div>
+
+              <div class="share">
+                <span>المشاركة</span>
+                <div class="share-icons d-inline-flex gap-2">
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-linkedin-in"></i>
+
+                </div>
+              </div>
+
+
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- end quick  view products  -->
+
+  <!-- cart -->
+
+  <div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="cart"
+    aria-labelledby="offcanvasScrollingLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart"> سلة المشتريات </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <div class="row row-cols-1 row-mini-card m-1">
+        <div class="col-12 mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/products/product 2.webp" alt="">
+          <p>بنطال جينز</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+
+        <div class="col-12 mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/products/product 3.webp" alt="">
+          <p>حذاء air fors</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+
+        <div class="col-12 mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/products/product 5.webp" alt="">
+          <p>سترة شتوية</p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+
+        <div class="col-12 mini-card d-flex justify-content-between align-items-center">
+          <img class="img-fluid w-25" src="images/products/product 6.webp" alt="">
+          <p>كنزات </p>
+          <div class="btn-group btns-quantity-mini">
+            <button type="button" class="btn">+</button>
+            <button type="button" class="btn">1</button>
+            <button type="button" class="btn">-</button>
+          </div>
+        </div>
+
+      </div>
+      <div class="d-flex flex-column gap-3">
+         <p class="alert alert-danger my-3 p-3 text-center">مجموع المنتجات 240$ فقط</p>
+         <a href="cart.html" class="btn btn-danger w-100">عرض السلة </a>
+        <a href="checkout.html" class="btn btn-primary w-100">اتمام الطلب</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- end cart  -->
+
+  <!-- start filter -->
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="filter" aria-labelledby="offcanvasScrollingLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart"> الفلترة </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <div class="filter-section sticky-lg-top">
+        <h4 class="filter-title">فلترة عن طريق البحث :</h4>
+        <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه :">
+        <select name="" id="" class="form-select mt-3">
+          <option value="">ستر</option>
+          <option value="">جواكيت</option>
+        </select>
+        <hr>
+
+        <h4 class="filter-title">فلترة بالتصنيف :</h4>
+
+        <div class="filter-radio d-flex flex-column gap-2">
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">the north face</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">canada goose</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">helly hansen </label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">marmot</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">patagonia</label>
+          </div>
+        </div>
+        <hr>
+        <h4 class="filter-title mt-3">فلترة بنوع المنتج :</h4>
+
+        <div class="filter-radio d-flex flex-column gap-2">
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">color</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">size</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">quality</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">waterproof</label>
+          </div>
+          <div>
+            <input name="category" type="radio" class="form-check-input">
+            <label for="" class="form-label">hoodie</label>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- end filter  -->
+
+
+  <!-- login-->
+
+  <div class="offcanvas offcanvas-end" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="login"
+    aria-labelledby="offcanvasScrollingLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="login">تسجيل الدخول </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="mini-login">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label">اسم المستخدم او البريد </label>
+            <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+          </div>
+          <div class="mb-3">
+            <label for="Password" class="form-label">كلمة المرور</label>
+            <input type="password" class="form-control" id="Password">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">تذكر بياناتي </label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+        </form>
+
+        <div class="alert alert-danger my-3 text-center">
+          <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+        </div>
+        <hr>
+
+
+        <div class="text-center mt-3">
+          <i class="fa-regular fa-user fa-4x"></i>
+          <p>لا يوجد لديك حساب ؟</p>
+
+          <a href="" class="btn btn-danger w-100 text-white">انشاء حساب جديد</a>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+
+  <!-- end login  -->
+
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
